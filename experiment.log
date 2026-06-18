@@ -1,0 +1,365 @@
+2026-06-19 00:31:15,474 | INFO | Device: cuda
+2026-06-19 00:31:22,485 | INFO | Loading model: gpt2-medium
+2026-06-19 00:31:23,066 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:23,369 | INFO | HTTP Request: GET https://huggingface.co/gpt2-medium/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:23,369 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-19 00:31:23,698 | INFO | HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-06-19 00:31:23,989 | INFO | HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-06-19 00:31:24,280 | INFO | HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-06-19 00:31:24,572 | INFO | HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-06-19 00:31:24,868 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/vocab.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:25,164 | INFO | HTTP Request: GET https://huggingface.co/gpt2-medium/resolve/main/vocab.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:26,335 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/merges.txt "HTTP/1.1 200 OK"
+2026-06-19 00:31:26,628 | INFO | HTTP Request: GET https://huggingface.co/gpt2-medium/resolve/main/merges.txt "HTTP/1.1 200 OK"
+2026-06-19 00:31:27,313 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-06-19 00:31:27,601 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-06-19 00:31:27,890 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:28,183 | INFO | HTTP Request: GET https://huggingface.co/gpt2-medium/resolve/main/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:29,359 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-06-19 00:31:29,969 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:30,260 | INFO | HTTP Request: GET https://huggingface.co/gpt2-medium/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-06-19 00:31:30,555 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-06-19 00:31:30,885 | INFO | HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/xet-read-token/6dcaa7a952f72f9298047fd5137cd6e4f05f41da "HTTP/1.1 200 OK"
+2026-06-19 00:41:34,235 | INFO | Device: cuda
+2026-06-19 00:41:34,247 | INFO | Loading model: gpt2-medium
+2026-06-19 00:41:34,774 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-19 00:41:35,044 | INFO | HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-06-19 00:41:35,306 | INFO | HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-06-19 00:41:35,584 | INFO | HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-06-19 00:41:35,854 | INFO | HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-06-19 00:41:36,443 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-06-19 00:41:36,724 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-06-19 00:41:37,002 | INFO | HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/xet-read-token/6dcaa7a952f72f9298047fd5137cd6e4f05f41da "HTTP/1.1 200 OK"
+2026-06-19 00:45:06,237 | INFO | HTTP Request: HEAD https://huggingface.co/gpt2-medium/resolve/main/generation_config.json "HTTP/1.1 200 OK"
+2026-06-19 00:45:06,502 | INFO | HTTP Request: GET https://huggingface.co/gpt2-medium/resolve/main/generation_config.json "HTTP/1.1 200 OK"
+2026-06-19 00:45:06,502 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-19 00:45:07,542 | INFO | Model loaded. Parameters: 354,823,168
+2026-06-19 00:45:12,300 | INFO | Starting parameter sweep experiment
+2026-06-19 00:45:12,302 | INFO | Temperatures: [0.3, 0.7, 1.0, 1.4, 1.8]
+2026-06-19 00:45:12,304 | INFO | Top-K values: [0, 10, 50, 100]
+2026-06-19 00:45:12,305 | INFO | Top-P values: [0.7, 0.9, 0.95, 1.0]
+2026-06-19 00:45:15,161 | INFO | style=creative | temp=0.3 | top_k=0 | top_p=0.7 | diversity=0.925
+2026-06-19 00:45:17,955 | INFO | style=creative | temp=0.3 | top_k=0 | top_p=0.9 | diversity=0.95
+2026-06-19 00:45:20,765 | INFO | style=creative | temp=0.3 | top_k=0 | top_p=0.95 | diversity=0.925
+2026-06-19 00:45:23,423 | INFO | style=creative | temp=0.3 | top_k=0 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:45:26,117 | INFO | style=creative | temp=0.3 | top_k=10 | top_p=0.7 | diversity=0.95
+2026-06-19 00:45:28,777 | INFO | style=creative | temp=0.3 | top_k=10 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:45:31,447 | INFO | style=creative | temp=0.3 | top_k=10 | top_p=0.95 | diversity=0.9125
+2026-06-19 00:45:34,171 | INFO | style=creative | temp=0.3 | top_k=10 | top_p=1.0 | diversity=0.925
+2026-06-19 00:45:36,810 | INFO | style=creative | temp=0.3 | top_k=50 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:45:39,897 | INFO | style=creative | temp=0.3 | top_k=50 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:45:42,391 | INFO | style=creative | temp=0.3 | top_k=50 | top_p=0.95 | diversity=0.9545
+2026-06-19 00:45:43,928 | INFO | style=creative | temp=0.3 | top_k=50 | top_p=1.0 | diversity=0.9512
+2026-06-19 00:45:46,801 | INFO | style=creative | temp=0.3 | top_k=100 | top_p=0.7 | diversity=0.95
+2026-06-19 00:45:49,795 | INFO | style=creative | temp=0.3 | top_k=100 | top_p=0.9 | diversity=0.9125
+2026-06-19 00:45:52,806 | INFO | style=creative | temp=0.3 | top_k=100 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:45:55,973 | INFO | style=creative | temp=0.3 | top_k=100 | top_p=1.0 | diversity=0.9375
+2026-06-19 00:45:57,144 | INFO | style=creative | temp=0.7 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:46:00,136 | INFO | style=creative | temp=0.7 | top_k=0 | top_p=0.9 | diversity=0.9
+2026-06-19 00:46:03,182 | INFO | style=creative | temp=0.7 | top_k=0 | top_p=0.95 | diversity=0.95
+2026-06-19 00:46:05,428 | INFO | style=creative | temp=0.7 | top_k=0 | top_p=1.0 | diversity=0.9839
+2026-06-19 00:46:08,298 | INFO | style=creative | temp=0.7 | top_k=10 | top_p=0.7 | diversity=0.925
+2026-06-19 00:46:10,931 | INFO | style=creative | temp=0.7 | top_k=10 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:46:13,554 | INFO | style=creative | temp=0.7 | top_k=10 | top_p=0.95 | diversity=0.925
+2026-06-19 00:46:16,248 | INFO | style=creative | temp=0.7 | top_k=10 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:46:19,000 | INFO | style=creative | temp=0.7 | top_k=50 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:46:21,640 | INFO | style=creative | temp=0.7 | top_k=50 | top_p=0.9 | diversity=0.975
+2026-06-19 00:46:24,295 | INFO | style=creative | temp=0.7 | top_k=50 | top_p=0.95 | diversity=0.925
+2026-06-19 00:46:26,932 | INFO | style=creative | temp=0.7 | top_k=50 | top_p=1.0 | diversity=0.95
+2026-06-19 00:46:29,888 | INFO | style=creative | temp=0.7 | top_k=100 | top_p=0.7 | diversity=0.925
+2026-06-19 00:46:32,535 | INFO | style=creative | temp=0.7 | top_k=100 | top_p=0.9 | diversity=0.971
+2026-06-19 00:46:35,459 | INFO | style=creative | temp=0.7 | top_k=100 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:46:38,145 | INFO | style=creative | temp=0.7 | top_k=100 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:46:40,716 | INFO | style=creative | temp=1.0 | top_k=0 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:46:43,296 | INFO | style=creative | temp=1.0 | top_k=0 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:46:45,898 | INFO | style=creative | temp=1.0 | top_k=0 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:46:48,509 | INFO | style=creative | temp=1.0 | top_k=0 | top_p=1.0 | diversity=0.95
+2026-06-19 00:46:50,794 | INFO | style=creative | temp=1.0 | top_k=10 | top_p=0.7 | diversity=0.9718
+2026-06-19 00:46:53,475 | INFO | style=creative | temp=1.0 | top_k=10 | top_p=0.9 | diversity=0.95
+2026-06-19 00:46:56,223 | INFO | style=creative | temp=1.0 | top_k=10 | top_p=0.95 | diversity=0.975
+2026-06-19 00:46:58,132 | INFO | style=creative | temp=1.0 | top_k=10 | top_p=1.0 | diversity=0.9483
+2026-06-19 00:46:59,176 | INFO | style=creative | temp=1.0 | top_k=50 | top_p=0.7 | diversity=0.9688
+2026-06-19 00:47:01,963 | INFO | style=creative | temp=1.0 | top_k=50 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:47:04,613 | INFO | style=creative | temp=1.0 | top_k=50 | top_p=0.95 | diversity=0.9125
+2026-06-19 00:47:07,187 | INFO | style=creative | temp=1.0 | top_k=50 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:47:09,125 | INFO | style=creative | temp=1.0 | top_k=100 | top_p=0.7 | diversity=0.9661
+2026-06-19 00:47:11,816 | INFO | style=creative | temp=1.0 | top_k=100 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:47:14,501 | INFO | style=creative | temp=1.0 | top_k=100 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:47:17,142 | INFO | style=creative | temp=1.0 | top_k=100 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:47:19,770 | INFO | style=creative | temp=1.4 | top_k=0 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:47:22,500 | INFO | style=creative | temp=1.4 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:47:25,100 | INFO | style=creative | temp=1.4 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:47:27,730 | INFO | style=creative | temp=1.4 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:47:29,635 | INFO | style=creative | temp=1.4 | top_k=10 | top_p=0.7 | diversity=0.9636
+2026-06-19 00:47:32,332 | INFO | style=creative | temp=1.4 | top_k=10 | top_p=0.9 | diversity=0.9
+2026-06-19 00:47:34,522 | INFO | style=creative | temp=1.4 | top_k=10 | top_p=0.95 | diversity=0.9848
+2026-06-19 00:47:37,249 | INFO | style=creative | temp=1.4 | top_k=10 | top_p=1.0 | diversity=0.975
+2026-06-19 00:47:39,874 | INFO | style=creative | temp=1.4 | top_k=50 | top_p=0.7 | diversity=0.975
+2026-06-19 00:47:42,543 | INFO | style=creative | temp=1.4 | top_k=50 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:47:45,190 | INFO | style=creative | temp=1.4 | top_k=50 | top_p=0.95 | diversity=0.9125
+2026-06-19 00:47:47,748 | INFO | style=creative | temp=1.4 | top_k=50 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:47:50,382 | INFO | style=creative | temp=1.4 | top_k=100 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:47:53,022 | INFO | style=creative | temp=1.4 | top_k=100 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:47:55,632 | INFO | style=creative | temp=1.4 | top_k=100 | top_p=0.95 | diversity=0.975
+2026-06-19 00:47:58,227 | INFO | style=creative | temp=1.4 | top_k=100 | top_p=1.0 | diversity=0.975
+2026-06-19 00:48:00,800 | INFO | style=creative | temp=1.8 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:48:03,767 | INFO | style=creative | temp=1.8 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:48:06,345 | INFO | style=creative | temp=1.8 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:48:08,966 | INFO | style=creative | temp=1.8 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:48:11,635 | INFO | style=creative | temp=1.8 | top_k=10 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:48:14,285 | INFO | style=creative | temp=1.8 | top_k=10 | top_p=0.9 | diversity=1.0
+2026-06-19 00:48:16,953 | INFO | style=creative | temp=1.8 | top_k=10 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:48:19,591 | INFO | style=creative | temp=1.8 | top_k=10 | top_p=1.0 | diversity=0.975
+2026-06-19 00:48:22,323 | INFO | style=creative | temp=1.8 | top_k=50 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:48:24,960 | INFO | style=creative | temp=1.8 | top_k=50 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:48:27,683 | INFO | style=creative | temp=1.8 | top_k=50 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:48:30,282 | INFO | style=creative | temp=1.8 | top_k=50 | top_p=1.0 | diversity=0.975
+2026-06-19 00:48:32,991 | INFO | style=creative | temp=1.8 | top_k=100 | top_p=0.7 | diversity=1.0
+2026-06-19 00:48:35,601 | INFO | style=creative | temp=1.8 | top_k=100 | top_p=0.9 | diversity=1.0
+2026-06-19 00:48:38,219 | INFO | style=creative | temp=1.8 | top_k=100 | top_p=0.95 | diversity=0.95
+2026-06-19 00:48:40,769 | INFO | style=creative | temp=1.8 | top_k=100 | top_p=1.0 | diversity=1.0
+2026-06-19 00:48:43,479 | INFO | style=factual | temp=0.3 | top_k=0 | top_p=0.7 | diversity=0.95
+2026-06-19 00:48:46,215 | INFO | style=factual | temp=0.3 | top_k=0 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:48:48,874 | INFO | style=factual | temp=0.3 | top_k=0 | top_p=0.95 | diversity=0.975
+2026-06-19 00:48:51,488 | INFO | style=factual | temp=0.3 | top_k=0 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:48:53,411 | INFO | style=factual | temp=0.3 | top_k=10 | top_p=0.7 | diversity=0.9655
+2026-06-19 00:48:56,013 | INFO | style=factual | temp=0.3 | top_k=10 | top_p=0.9 | diversity=0.95
+2026-06-19 00:48:58,685 | INFO | style=factual | temp=0.3 | top_k=10 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:49:00,875 | INFO | style=factual | temp=0.3 | top_k=10 | top_p=1.0 | diversity=0.9559
+2026-06-19 00:49:03,475 | INFO | style=factual | temp=0.3 | top_k=50 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:49:06,136 | INFO | style=factual | temp=0.3 | top_k=50 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:49:08,761 | INFO | style=factual | temp=0.3 | top_k=50 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:49:11,478 | INFO | style=factual | temp=0.3 | top_k=50 | top_p=1.0 | diversity=0.925
+2026-06-19 00:49:14,090 | INFO | style=factual | temp=0.3 | top_k=100 | top_p=0.7 | diversity=0.925
+2026-06-19 00:49:16,820 | INFO | style=factual | temp=0.3 | top_k=100 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:49:18,867 | INFO | style=factual | temp=0.3 | top_k=100 | top_p=0.95 | diversity=0.9333
+2026-06-19 00:49:21,527 | INFO | style=factual | temp=0.3 | top_k=100 | top_p=1.0 | diversity=0.925
+2026-06-19 00:49:24,098 | INFO | style=factual | temp=0.7 | top_k=0 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:49:26,731 | INFO | style=factual | temp=0.7 | top_k=0 | top_p=0.9 | diversity=0.9155
+2026-06-19 00:49:29,174 | INFO | style=factual | temp=0.7 | top_k=0 | top_p=0.95 | diversity=0.973
+2026-06-19 00:49:31,809 | INFO | style=factual | temp=0.7 | top_k=0 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:49:34,521 | INFO | style=factual | temp=0.7 | top_k=10 | top_p=0.7 | diversity=0.95
+2026-06-19 00:49:37,198 | INFO | style=factual | temp=0.7 | top_k=10 | top_p=0.9 | diversity=0.975
+2026-06-19 00:49:39,852 | INFO | style=factual | temp=0.7 | top_k=10 | top_p=0.95 | diversity=0.9125
+2026-06-19 00:49:42,607 | INFO | style=factual | temp=0.7 | top_k=10 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:49:44,165 | INFO | style=factual | temp=0.7 | top_k=50 | top_p=0.7 | diversity=0.9792
+2026-06-19 00:49:46,853 | INFO | style=factual | temp=0.7 | top_k=50 | top_p=0.9 | diversity=0.925
+2026-06-19 00:49:49,458 | INFO | style=factual | temp=0.7 | top_k=50 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:49:52,187 | INFO | style=factual | temp=0.7 | top_k=50 | top_p=1.0 | diversity=0.975
+2026-06-19 00:49:54,825 | INFO | style=factual | temp=0.7 | top_k=100 | top_p=0.7 | diversity=0.975
+2026-06-19 00:49:57,402 | INFO | style=factual | temp=0.7 | top_k=100 | top_p=0.9 | diversity=0.95
+2026-06-19 00:50:00,050 | INFO | style=factual | temp=0.7 | top_k=100 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:50:01,634 | INFO | style=factual | temp=0.7 | top_k=100 | top_p=1.0 | diversity=0.9574
+2026-06-19 00:50:04,313 | INFO | style=factual | temp=1.0 | top_k=0 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:50:06,888 | INFO | style=factual | temp=1.0 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:50:09,615 | INFO | style=factual | temp=1.0 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:50:12,215 | INFO | style=factual | temp=1.0 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:50:14,786 | INFO | style=factual | temp=1.0 | top_k=10 | top_p=0.7 | diversity=0.95
+2026-06-19 00:50:17,458 | INFO | style=factual | temp=1.0 | top_k=10 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:50:20,174 | INFO | style=factual | temp=1.0 | top_k=10 | top_p=0.95 | diversity=0.975
+2026-06-19 00:50:22,737 | INFO | style=factual | temp=1.0 | top_k=10 | top_p=1.0 | diversity=0.95
+2026-06-19 00:50:24,587 | INFO | style=factual | temp=1.0 | top_k=50 | top_p=0.7 | diversity=1.0
+2026-06-19 00:50:27,203 | INFO | style=factual | temp=1.0 | top_k=50 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:50:29,846 | INFO | style=factual | temp=1.0 | top_k=50 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:50:32,460 | INFO | style=factual | temp=1.0 | top_k=50 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:50:35,101 | INFO | style=factual | temp=1.0 | top_k=100 | top_p=0.7 | diversity=0.975
+2026-06-19 00:50:37,816 | INFO | style=factual | temp=1.0 | top_k=100 | top_p=0.9 | diversity=0.9125
+2026-06-19 00:50:40,544 | INFO | style=factual | temp=1.0 | top_k=100 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:50:43,165 | INFO | style=factual | temp=1.0 | top_k=100 | top_p=1.0 | diversity=0.95
+2026-06-19 00:50:45,800 | INFO | style=factual | temp=1.4 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:50:48,426 | INFO | style=factual | temp=1.4 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:50:51,190 | INFO | style=factual | temp=1.4 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:50:53,797 | INFO | style=factual | temp=1.4 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:50:56,435 | INFO | style=factual | temp=1.4 | top_k=10 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:50:59,035 | INFO | style=factual | temp=1.4 | top_k=10 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:51:01,674 | INFO | style=factual | temp=1.4 | top_k=10 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:51:04,216 | INFO | style=factual | temp=1.4 | top_k=10 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:51:06,970 | INFO | style=factual | temp=1.4 | top_k=50 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:51:09,597 | INFO | style=factual | temp=1.4 | top_k=50 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:51:12,223 | INFO | style=factual | temp=1.4 | top_k=50 | top_p=0.95 | diversity=0.975
+2026-06-19 00:51:14,872 | INFO | style=factual | temp=1.4 | top_k=50 | top_p=1.0 | diversity=0.975
+2026-06-19 00:51:17,496 | INFO | style=factual | temp=1.4 | top_k=100 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:51:20,105 | INFO | style=factual | temp=1.4 | top_k=100 | top_p=0.9 | diversity=0.975
+2026-06-19 00:51:22,714 | INFO | style=factual | temp=1.4 | top_k=100 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:51:25,379 | INFO | style=factual | temp=1.4 | top_k=100 | top_p=1.0 | diversity=0.975
+2026-06-19 00:51:28,016 | INFO | style=factual | temp=1.8 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:51:30,591 | INFO | style=factual | temp=1.8 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:51:33,201 | INFO | style=factual | temp=1.8 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:51:35,744 | INFO | style=factual | temp=1.8 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:51:38,357 | INFO | style=factual | temp=1.8 | top_k=10 | top_p=0.7 | diversity=1.0
+2026-06-19 00:51:40,995 | INFO | style=factual | temp=1.8 | top_k=10 | top_p=0.9 | diversity=0.95
+2026-06-19 00:51:43,661 | INFO | style=factual | temp=1.8 | top_k=10 | top_p=0.95 | diversity=0.925
+2026-06-19 00:51:46,244 | INFO | style=factual | temp=1.8 | top_k=10 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:51:47,023 | INFO | style=factual | temp=1.8 | top_k=50 | top_p=0.7 | diversity=1.0
+2026-06-19 00:51:48,598 | INFO | style=factual | temp=1.8 | top_k=50 | top_p=0.9 | diversity=0.9783
+2026-06-19 00:51:51,273 | INFO | style=factual | temp=1.8 | top_k=50 | top_p=0.95 | diversity=0.95
+2026-06-19 00:51:53,832 | INFO | style=factual | temp=1.8 | top_k=50 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:51:56,471 | INFO | style=factual | temp=1.8 | top_k=100 | top_p=0.7 | diversity=0.975
+2026-06-19 00:51:59,129 | INFO | style=factual | temp=1.8 | top_k=100 | top_p=0.9 | diversity=1.0
+2026-06-19 00:52:00,162 | INFO | style=factual | temp=1.8 | top_k=100 | top_p=0.95 | diversity=1.0
+2026-06-19 00:52:02,777 | INFO | style=factual | temp=1.8 | top_k=100 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:52:03,655 | INFO | style=dialogue | temp=0.3 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:52:04,586 | INFO | style=dialogue | temp=0.3 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:52:07,337 | INFO | style=dialogue | temp=0.3 | top_k=0 | top_p=0.95 | diversity=0.95
+2026-06-19 00:52:09,343 | INFO | style=dialogue | temp=0.3 | top_k=0 | top_p=1.0 | diversity=0.9388
+2026-06-19 00:52:12,320 | INFO | style=dialogue | temp=0.3 | top_k=10 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:52:14,858 | INFO | style=dialogue | temp=0.3 | top_k=10 | top_p=0.9 | diversity=0.971
+2026-06-19 00:52:17,741 | INFO | style=dialogue | temp=0.3 | top_k=10 | top_p=0.95 | diversity=0.9375
+2026-06-19 00:52:20,784 | INFO | style=dialogue | temp=0.3 | top_k=10 | top_p=1.0 | diversity=0.95
+2026-06-19 00:52:21,836 | INFO | style=dialogue | temp=0.3 | top_k=50 | top_p=0.7 | diversity=0.9667
+2026-06-19 00:52:24,622 | INFO | style=dialogue | temp=0.3 | top_k=50 | top_p=0.9 | diversity=0.975
+2026-06-19 00:52:27,444 | INFO | style=dialogue | temp=0.3 | top_k=50 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:52:30,824 | INFO | style=dialogue | temp=0.3 | top_k=50 | top_p=1.0 | diversity=0.925
+2026-06-19 00:52:33,706 | INFO | style=dialogue | temp=0.3 | top_k=100 | top_p=0.7 | diversity=0.9125
+2026-06-19 00:52:36,799 | INFO | style=dialogue | temp=0.3 | top_k=100 | top_p=0.9 | diversity=0.95
+2026-06-19 00:52:39,639 | INFO | style=dialogue | temp=0.3 | top_k=100 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:52:42,281 | INFO | style=dialogue | temp=0.3 | top_k=100 | top_p=1.0 | diversity=0.9375
+2026-06-19 00:52:45,039 | INFO | style=dialogue | temp=0.7 | top_k=0 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:52:47,822 | INFO | style=dialogue | temp=0.7 | top_k=0 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:52:50,667 | INFO | style=dialogue | temp=0.7 | top_k=0 | top_p=0.95 | diversity=0.95
+2026-06-19 00:52:53,454 | INFO | style=dialogue | temp=0.7 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:52:54,526 | INFO | style=dialogue | temp=0.7 | top_k=10 | top_p=0.7 | diversity=0.9697
+2026-06-19 00:52:56,696 | INFO | style=dialogue | temp=0.7 | top_k=10 | top_p=0.9 | diversity=0.9077
+2026-06-19 00:52:59,573 | INFO | style=dialogue | temp=0.7 | top_k=10 | top_p=0.95 | diversity=0.975
+2026-06-19 00:53:02,268 | INFO | style=dialogue | temp=0.7 | top_k=10 | top_p=1.0 | diversity=0.925
+2026-06-19 00:53:05,121 | INFO | style=dialogue | temp=0.7 | top_k=50 | top_p=0.7 | diversity=1.0
+2026-06-19 00:53:06,414 | INFO | style=dialogue | temp=0.7 | top_k=50 | top_p=0.9 | diversity=0.973
+2026-06-19 00:53:09,100 | INFO | style=dialogue | temp=0.7 | top_k=50 | top_p=0.95 | diversity=0.925
+2026-06-19 00:53:11,758 | INFO | style=dialogue | temp=0.7 | top_k=50 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:53:14,553 | INFO | style=dialogue | temp=0.7 | top_k=100 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:53:16,368 | INFO | style=dialogue | temp=0.7 | top_k=100 | top_p=0.9 | diversity=0.9643
+2026-06-19 00:53:18,957 | INFO | style=dialogue | temp=0.7 | top_k=100 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:53:21,487 | INFO | style=dialogue | temp=0.7 | top_k=100 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:53:24,068 | INFO | style=dialogue | temp=1.0 | top_k=0 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:53:26,588 | INFO | style=dialogue | temp=1.0 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:53:29,577 | INFO | style=dialogue | temp=1.0 | top_k=0 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:53:33,085 | INFO | style=dialogue | temp=1.0 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:53:35,906 | INFO | style=dialogue | temp=1.0 | top_k=10 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:53:38,656 | INFO | style=dialogue | temp=1.0 | top_k=10 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:53:41,733 | INFO | style=dialogue | temp=1.0 | top_k=10 | top_p=0.95 | diversity=0.925
+2026-06-19 00:53:42,214 | INFO | style=dialogue | temp=1.0 | top_k=10 | top_p=1.0 | diversity=1.0
+2026-06-19 00:53:44,812 | INFO | style=dialogue | temp=1.0 | top_k=50 | top_p=0.7 | diversity=0.9125
+2026-06-19 00:53:47,396 | INFO | style=dialogue | temp=1.0 | top_k=50 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:53:50,201 | INFO | style=dialogue | temp=1.0 | top_k=50 | top_p=0.95 | diversity=0.975
+2026-06-19 00:53:51,166 | INFO | style=dialogue | temp=1.0 | top_k=50 | top_p=1.0 | diversity=1.0
+2026-06-19 00:53:53,976 | INFO | style=dialogue | temp=1.0 | top_k=100 | top_p=0.7 | diversity=0.925
+2026-06-19 00:53:55,188 | INFO | style=dialogue | temp=1.0 | top_k=100 | top_p=0.9 | diversity=0.9444
+2026-06-19 00:53:57,837 | INFO | style=dialogue | temp=1.0 | top_k=100 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:54:00,375 | INFO | style=dialogue | temp=1.0 | top_k=100 | top_p=1.0 | diversity=0.9211
+2026-06-19 00:54:03,273 | INFO | style=dialogue | temp=1.4 | top_k=0 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:54:05,345 | INFO | style=dialogue | temp=1.4 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:54:08,195 | INFO | style=dialogue | temp=1.4 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:54:11,172 | INFO | style=dialogue | temp=1.4 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:54:11,774 | INFO | style=dialogue | temp=1.4 | top_k=10 | top_p=0.7 | diversity=1.0
+2026-06-19 00:54:14,810 | INFO | style=dialogue | temp=1.4 | top_k=10 | top_p=0.9 | diversity=0.975
+2026-06-19 00:54:17,881 | INFO | style=dialogue | temp=1.4 | top_k=10 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:54:20,970 | INFO | style=dialogue | temp=1.4 | top_k=10 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:54:23,195 | INFO | style=dialogue | temp=1.4 | top_k=50 | top_p=0.7 | diversity=1.0
+2026-06-19 00:54:26,346 | INFO | style=dialogue | temp=1.4 | top_k=50 | top_p=0.9 | diversity=0.975
+2026-06-19 00:54:29,188 | INFO | style=dialogue | temp=1.4 | top_k=50 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:54:32,183 | INFO | style=dialogue | temp=1.4 | top_k=50 | top_p=1.0 | diversity=0.975
+2026-06-19 00:54:35,089 | INFO | style=dialogue | temp=1.4 | top_k=100 | top_p=0.7 | diversity=0.95
+2026-06-19 00:54:38,135 | INFO | style=dialogue | temp=1.4 | top_k=100 | top_p=0.9 | diversity=1.0
+2026-06-19 00:54:41,118 | INFO | style=dialogue | temp=1.4 | top_k=100 | top_p=0.95 | diversity=0.975
+2026-06-19 00:54:43,784 | INFO | style=dialogue | temp=1.4 | top_k=100 | top_p=1.0 | diversity=1.0
+2026-06-19 00:54:46,372 | INFO | style=dialogue | temp=1.8 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:54:49,023 | INFO | style=dialogue | temp=1.8 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:54:51,564 | INFO | style=dialogue | temp=1.8 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:54:54,360 | INFO | style=dialogue | temp=1.8 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:54:54,969 | INFO | style=dialogue | temp=1.8 | top_k=10 | top_p=0.7 | diversity=1.0
+2026-06-19 00:54:57,688 | INFO | style=dialogue | temp=1.8 | top_k=10 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:55:00,368 | INFO | style=dialogue | temp=1.8 | top_k=10 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:55:03,053 | INFO | style=dialogue | temp=1.8 | top_k=10 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:55:05,732 | INFO | style=dialogue | temp=1.8 | top_k=50 | top_p=0.7 | diversity=0.95
+2026-06-19 00:55:08,381 | INFO | style=dialogue | temp=1.8 | top_k=50 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:55:10,927 | INFO | style=dialogue | temp=1.8 | top_k=50 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:55:13,635 | INFO | style=dialogue | temp=1.8 | top_k=50 | top_p=1.0 | diversity=1.0
+2026-06-19 00:55:16,349 | INFO | style=dialogue | temp=1.8 | top_k=100 | top_p=0.7 | diversity=1.0
+2026-06-19 00:55:18,994 | INFO | style=dialogue | temp=1.8 | top_k=100 | top_p=0.9 | diversity=0.975
+2026-06-19 00:55:21,676 | INFO | style=dialogue | temp=1.8 | top_k=100 | top_p=0.95 | diversity=0.975
+2026-06-19 00:55:24,264 | INFO | style=dialogue | temp=1.8 | top_k=100 | top_p=1.0 | diversity=1.0
+2026-06-19 00:55:26,886 | INFO | style=technical | temp=0.3 | top_k=0 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:55:29,536 | INFO | style=technical | temp=0.3 | top_k=0 | top_p=0.9 | diversity=0.95
+2026-06-19 00:55:32,063 | INFO | style=technical | temp=0.3 | top_k=0 | top_p=0.95 | diversity=0.95
+2026-06-19 00:55:34,585 | INFO | style=technical | temp=0.3 | top_k=0 | top_p=1.0 | diversity=0.95
+2026-06-19 00:55:37,171 | INFO | style=technical | temp=0.3 | top_k=10 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:55:39,820 | INFO | style=technical | temp=0.3 | top_k=10 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:55:42,364 | INFO | style=technical | temp=0.3 | top_k=10 | top_p=0.95 | diversity=0.9375
+2026-06-19 00:55:45,072 | INFO | style=technical | temp=0.3 | top_k=10 | top_p=1.0 | diversity=0.95
+2026-06-19 00:55:47,664 | INFO | style=technical | temp=0.3 | top_k=50 | top_p=0.7 | diversity=0.975
+2026-06-19 00:55:50,310 | INFO | style=technical | temp=0.3 | top_k=50 | top_p=0.9 | diversity=0.9125
+2026-06-19 00:55:53,773 | INFO | style=technical | temp=0.3 | top_k=50 | top_p=0.95 | diversity=0.9375
+2026-06-19 00:55:56,949 | INFO | style=technical | temp=0.3 | top_k=50 | top_p=1.0 | diversity=0.9375
+2026-06-19 00:56:00,287 | INFO | style=technical | temp=0.3 | top_k=100 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:56:03,247 | INFO | style=technical | temp=0.3 | top_k=100 | top_p=0.9 | diversity=0.9125
+2026-06-19 00:56:06,175 | INFO | style=technical | temp=0.3 | top_k=100 | top_p=0.95 | diversity=0.95
+2026-06-19 00:56:08,997 | INFO | style=technical | temp=0.3 | top_k=100 | top_p=1.0 | diversity=0.8875
+2026-06-19 00:56:10,244 | INFO | style=technical | temp=0.7 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:56:12,505 | INFO | style=technical | temp=0.7 | top_k=0 | top_p=0.9 | diversity=0.9565
+2026-06-19 00:56:15,047 | INFO | style=technical | temp=0.7 | top_k=0 | top_p=0.95 | diversity=0.975
+2026-06-19 00:56:17,534 | INFO | style=technical | temp=0.7 | top_k=0 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:56:20,193 | INFO | style=technical | temp=0.7 | top_k=10 | top_p=0.7 | diversity=0.95
+2026-06-19 00:56:22,796 | INFO | style=technical | temp=0.7 | top_k=10 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:56:25,415 | INFO | style=technical | temp=0.7 | top_k=10 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:56:28,480 | INFO | style=technical | temp=0.7 | top_k=10 | top_p=1.0 | diversity=0.95
+2026-06-19 00:56:31,430 | INFO | style=technical | temp=0.7 | top_k=50 | top_p=0.7 | diversity=0.9375
+2026-06-19 00:56:34,430 | INFO | style=technical | temp=0.7 | top_k=50 | top_p=0.9 | diversity=0.975
+2026-06-19 00:56:34,661 | INFO | style=technical | temp=0.7 | top_k=50 | top_p=0.95 | diversity=1.0
+2026-06-19 00:56:37,679 | INFO | style=technical | temp=0.7 | top_k=50 | top_p=1.0 | diversity=0.9625
+2026-06-19 00:56:40,756 | INFO | style=technical | temp=0.7 | top_k=100 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:56:43,786 | INFO | style=technical | temp=0.7 | top_k=100 | top_p=0.9 | diversity=0.9375
+2026-06-19 00:56:46,660 | INFO | style=technical | temp=0.7 | top_k=100 | top_p=0.95 | diversity=0.9125
+2026-06-19 00:56:49,898 | INFO | style=technical | temp=0.7 | top_k=100 | top_p=1.0 | diversity=0.975
+2026-06-19 00:56:52,792 | INFO | style=technical | temp=1.0 | top_k=0 | top_p=0.7 | diversity=0.9625
+2026-06-19 00:56:55,665 | INFO | style=technical | temp=1.0 | top_k=0 | top_p=0.9 | diversity=0.975
+2026-06-19 00:56:58,172 | INFO | style=technical | temp=1.0 | top_k=0 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:57:00,813 | INFO | style=technical | temp=1.0 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:57:03,364 | INFO | style=technical | temp=1.0 | top_k=10 | top_p=0.7 | diversity=0.975
+2026-06-19 00:57:05,934 | INFO | style=technical | temp=1.0 | top_k=10 | top_p=0.9 | diversity=0.95
+2026-06-19 00:57:08,577 | INFO | style=technical | temp=1.0 | top_k=10 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:57:11,108 | INFO | style=technical | temp=1.0 | top_k=10 | top_p=1.0 | diversity=0.95
+2026-06-19 00:57:13,660 | INFO | style=technical | temp=1.0 | top_k=50 | top_p=0.7 | diversity=0.95
+2026-06-19 00:57:16,208 | INFO | style=technical | temp=1.0 | top_k=50 | top_p=0.9 | diversity=0.975
+2026-06-19 00:57:18,720 | INFO | style=technical | temp=1.0 | top_k=50 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:57:21,422 | INFO | style=technical | temp=1.0 | top_k=50 | top_p=1.0 | diversity=0.975
+2026-06-19 00:57:24,032 | INFO | style=technical | temp=1.0 | top_k=100 | top_p=0.7 | diversity=0.975
+2026-06-19 00:57:26,687 | INFO | style=technical | temp=1.0 | top_k=100 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:57:29,274 | INFO | style=technical | temp=1.0 | top_k=100 | top_p=0.95 | diversity=0.9625
+2026-06-19 00:57:29,593 | INFO | style=technical | temp=1.0 | top_k=100 | top_p=1.0 | diversity=1.0
+2026-06-19 00:57:32,109 | INFO | style=technical | temp=1.4 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:57:34,722 | INFO | style=technical | temp=1.4 | top_k=0 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:57:37,497 | INFO | style=technical | temp=1.4 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:57:39,961 | INFO | style=technical | temp=1.4 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:57:42,526 | INFO | style=technical | temp=1.4 | top_k=10 | top_p=0.7 | diversity=1.0
+2026-06-19 00:57:45,163 | INFO | style=technical | temp=1.4 | top_k=10 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:57:47,773 | INFO | style=technical | temp=1.4 | top_k=10 | top_p=0.95 | diversity=0.975
+2026-06-19 00:57:50,367 | INFO | style=technical | temp=1.4 | top_k=10 | top_p=1.0 | diversity=0.9875
+2026-06-19 00:57:53,007 | INFO | style=technical | temp=1.4 | top_k=50 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:57:55,547 | INFO | style=technical | temp=1.4 | top_k=50 | top_p=0.9 | diversity=0.9875
+2026-06-19 00:57:58,108 | INFO | style=technical | temp=1.4 | top_k=50 | top_p=0.95 | diversity=0.925
+2026-06-19 00:58:00,743 | INFO | style=technical | temp=1.4 | top_k=50 | top_p=1.0 | diversity=0.975
+2026-06-19 00:58:03,311 | INFO | style=technical | temp=1.4 | top_k=100 | top_p=0.7 | diversity=0.975
+2026-06-19 00:58:05,874 | INFO | style=technical | temp=1.4 | top_k=100 | top_p=0.9 | diversity=0.975
+2026-06-19 00:58:08,253 | INFO | style=technical | temp=1.4 | top_k=100 | top_p=0.95 | diversity=1.0
+2026-06-19 00:58:10,843 | INFO | style=technical | temp=1.4 | top_k=100 | top_p=1.0 | diversity=0.9375
+2026-06-19 00:58:13,397 | INFO | style=technical | temp=1.8 | top_k=0 | top_p=0.7 | diversity=1.0
+2026-06-19 00:58:15,897 | INFO | style=technical | temp=1.8 | top_k=0 | top_p=0.9 | diversity=1.0
+2026-06-19 00:58:18,481 | INFO | style=technical | temp=1.8 | top_k=0 | top_p=0.95 | diversity=1.0
+2026-06-19 00:58:20,978 | INFO | style=technical | temp=1.8 | top_k=0 | top_p=1.0 | diversity=1.0
+2026-06-19 00:58:23,638 | INFO | style=technical | temp=1.8 | top_k=10 | top_p=0.7 | diversity=0.95
+2026-06-19 00:58:26,320 | INFO | style=technical | temp=1.8 | top_k=10 | top_p=0.9 | diversity=0.9625
+2026-06-19 00:58:28,886 | INFO | style=technical | temp=1.8 | top_k=10 | top_p=0.95 | diversity=0.9375
+2026-06-19 00:58:30,889 | INFO | style=technical | temp=1.8 | top_k=10 | top_p=1.0 | diversity=1.0
+2026-06-19 00:58:33,536 | INFO | style=technical | temp=1.8 | top_k=50 | top_p=0.7 | diversity=0.9875
+2026-06-19 00:58:36,240 | INFO | style=technical | temp=1.8 | top_k=50 | top_p=0.9 | diversity=1.0
+2026-06-19 00:58:38,878 | INFO | style=technical | temp=1.8 | top_k=50 | top_p=0.95 | diversity=0.9875
+2026-06-19 00:58:41,405 | INFO | style=technical | temp=1.8 | top_k=50 | top_p=1.0 | diversity=1.0
+2026-06-19 00:58:41,537 | INFO | style=technical | temp=1.8 | top_k=100 | top_p=0.7 | diversity=1.0
+2026-06-19 00:58:44,143 | INFO | style=technical | temp=1.8 | top_k=100 | top_p=0.9 | diversity=1.0
+2026-06-19 00:58:47,121 | INFO | style=technical | temp=1.8 | top_k=100 | top_p=0.95 | diversity=0.975
+2026-06-19 00:58:49,665 | INFO | style=technical | temp=1.8 | top_k=100 | top_p=1.0 | diversity=1.0
+2026-06-19 00:58:49,713 | INFO | Experiment complete. Results saved to results.csv (320 rows)
+2026-06-19 00:58:50,564 | INFO | Plot 1 saved: plot_temperature_topp.png
+2026-06-19 00:58:52,236 | INFO | Plot 2 saved: plot_heatmap.png
+2026-06-19 00:58:52,502 | INFO | Plot 3 saved: plot_boxplot.png
+2026-06-19 00:59:27,099 | INFO | Summary saved to experiment_summary.json
